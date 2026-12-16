@@ -1,0 +1,1 @@
+# linq_dolgozat_20261216
