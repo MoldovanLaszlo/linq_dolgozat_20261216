@@ -1,0 +1,16 @@
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\bin\Debug\net10.0\HikingToursCLI.exe
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\bin\Debug\net10.0\HikingToursCLI.deps.json
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\bin\Debug\net10.0\HikingToursCLI.runtimeconfig.json
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\bin\Debug\net10.0\HikingToursCLI.runtimeconfig.dev.json
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\bin\Debug\net10.0\HikingToursCLI.dll
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\bin\Debug\net10.0\HikingToursCLI.pdb
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.AssemblyInfoInputs.cache
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.AssemblyInfo.cs
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.csproj.CoreCompileInputs.cache
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.dll
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\refint\HikingToursCLI.dll
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.pdb
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingToursCLI.genruntimeconfig.cache
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\ref\HikingToursCLI.dll
+C:\Users\moldovan.laszlo\Desktop\HikingToursCLI\HikingToursCLI\obj\Debug\net10.0\HikingTo.6782BB50.Up2Date
